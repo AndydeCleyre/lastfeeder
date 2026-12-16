@@ -32,7 +32,7 @@ requests==2.34.2
     # via flit
 tomli-w==1.2.0
     # via flit
-urllib3==2.8.0
+urllib3==2.8.1
     # via requests
 
 # The following packages are considered to be unsafe in a requirements file:
