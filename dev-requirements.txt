@@ -6,7 +6,7 @@ charset-normalizer==3.5.3
     # via requests
 click==8.5.1
     # via black
-docutils==0.23.1
+docutils==0.23.2
     # via flit
 flit==4.2.0
     # via -r dev-requirements.in
@@ -24,7 +24,7 @@ packaging==26.4
     # via black
 pathspec==1.1.1
     # via black
-platformdirs==4.15.1
+platformdirs==4.16.0
     # via black
 pytokens==0.4.1
     # via black
